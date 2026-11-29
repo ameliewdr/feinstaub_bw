@@ -1,39 +1,39 @@
 ,Messstelle,LQI<sub>BW</sub>,NO<sub>2</sub> [µg/m<sup>3</sup>],O<sub>3</sub> [µg/m<sup>3</sup>],PM<sub>10</sub> [µg/m<sup>3</sup>],"PM<sub>2,5</sub> [µg/m<sup>3</sup>]",Kategorie,Reg.-Bez.,extra_0,extra_1,extra_2,extra_3
-0,Aalen,4,4,3,14,29.0,34.0,36,31.0,31,städt. Hgr.,S
-1,Baden-Baden,3,3,3,32,5.0,23.0,24,21.0,22,städt. Hgr.,KA
-2,Bernhausen,3,3,3,38,4.0,26.0,30,23.0,25,städt. Hgr.,S
-3,Biberach,3,3,3,16,28.0,22.0,23,21.0,22,städt. Hgr.,TÜ
-4,Eggenstein,3,3,3,17,19.0,26.0,26,24.0,24,städt. Hgr.,KA
-5,Freiburg,3,3,3,30,3.0,28.0,30,26.0,26,städt. Hgr.,FR
-6,Freiburg Schwarzwaldstraße,3,3,3,34,,26.0,30,23.0,25,Verkehr,FR
-7,Friedrichshafen,2,3,3,24,17.0,21.0,23,20.0,22,städt. Hgr.,TÜ
-8,Gärtringen,2,2,2,26,4.0,20.0,21,19.0,20,städt. Hgr.,S
-9,Heidelberg,3,3,3,10,27.0,25.0,28,23.0,23,städt. Hgr.,KA
-10,Heilbronn,3,3,2,34,3.0,29.0,30,26.0,26,städt. Hgr.,S
-11,Heilbronn Weinsberger Straße-Ost,2,2,2,34,,,,,,Verkehr,S
-12,Karlsruhe Reinhold-Frank-Straße,3,3,3,26,,29.0,30,26.0,27,Verkehr,KA
-13,Karlsruhe-Nordwest,3,3,3,21,19.0,28.0,29,26.0,27,städt. Hgr.,KA
-14,Kehl,3,3,3,28,1.0,29.0,29,27.0,27,städt. Hgr.,FR
-15,Konstanz,3,3,3,30,12.0,23.0,23,21.0,21,städt. Hgr.,
-16,Ludwigsburg,3,3,3,27,10.0,27.0,28,25.0,25,städt. Hgr.,S
-17,Ludwigsburg Schlossstraße,3,3,3,40,,33.0,34,27.0,28,Spot (kontinuierlich),S
-18,Mannheim Friedrichsring,3,3,3,28,,30.0,30,23.0,23,Verkehr,KA
-19,Mannheim-Nord,3,3,3,25,14.0,26.0,26,23.0,24,städt. Hgr.,KA
-20,Neuenburg,3,3,3,30,3.0,30.0,33,27.0,27,städt. Hgr.,FR
-21,Pforzheim,3,3,3,37,7.0,29.0,29,27.0,27,städt. Hgr.,KA
-22,Pforzheim Luisenstraße,3,3,3,42,,30.0,32,26.0,27,Spot (kontinuierlich),KA
-23,Reutlingen,3,3,3,19,27.0,26.0,32,23.0,28,städt. Hgr.,TÜ
-24,Reutlingen Lederstraße-Ost,3,4,3,37,,38.0,39,26.0,29,Verkehr,TÜ
-25,Schramberg Oberndorfer Straße,2,2,2,32,,,,,,Verkehr,FR
-26,Schwarzwald-Süd,2,2,2,7,40.0,16.0,16,15.0,15,ländl. Hgr.,FR
-27,Schwäbisch Hall,3,3,3,25,7.0,26.0,27,24.0,24,städt. Hgr.,S
-28,Schwäbische Alb,2,3,3,14,36.0,20.0,24,19.0,23,ländl. Hgr.,TÜ
-29,Stuttgart Hauptstätter Straße,3,3,3,46,,30.0,34,26.0,28,Spot (kontinuierlich),S
-30,Stuttgart Hohenheimer Straße,2,2,2,34,,,,,,Spot (kontinuierlich),S
-31,Stuttgart-Bad Cannstatt,3,3,3,35,4.0,24.0,28,22.0,23,städt. Hgr.,S
-32,Tauberbischofsheim,3,3,2,18,5.0,24.0,25,23.0,23,städt. Hgr.,S
-33,Tübingen Mühlstraße,3,3,3,37,,29.0,34,26.0,28,Spot (kontinuierlich),TÜ
-34,Ulm,3,3,3,18,29.0,26.0,29,23.0,26,städt. Hgr.,TÜ
-35,Villingen-Schwenningen,3,3,2,32,5.0,25.0,26,23.0,24,städt. Hgr.,FR
-36,Weil am Rhein,3,3,3,18,25.0,24.0,29,22.0,26,städt. Hgr.,FR
-37,Wiesloch,3,3,2,13,21.0,25.0,25,24.0,24,städt. Hgr.,KA
+0,Aalen,,,4,,,,,,,städt. Hgr.,S
+1,Baden-Baden,,,3,,,,,,,städt. Hgr.,KA
+2,Bernhausen,,,3,,,,,,,städt. Hgr.,S
+3,Biberach,,,3,,,,,,,städt. Hgr.,TÜ
+4,Eggenstein,,,3,,,,,,,städt. Hgr.,KA
+5,Freiburg,,,3,,,,,,,städt. Hgr.,FR
+6,Freiburg Schwarzwaldstraße,,,3,,,,,,,Verkehr,FR
+7,Friedrichshafen,,,3,,,,,,,städt. Hgr.,TÜ
+8,Gärtringen,,,2,,,,,,,städt. Hgr.,S
+9,Heidelberg,,,3,,,,,,,städt. Hgr.,KA
+10,Heilbronn,,,3,,,,,,,städt. Hgr.,S
+11,Heilbronn Weinsberger Straße-Ost,,,2,,,,,,,Verkehr,S
+12,Karlsruhe Reinhold-Frank-Straße,,,3,,,,,,,Verkehr,KA
+13,Karlsruhe-Nordwest,,,3,,,,,,,städt. Hgr.,KA
+14,Kehl,,,3,,,,,,,städt. Hgr.,FR
+15,Konstanz,,,3,,,,,,,städt. Hgr.,
+16,Ludwigsburg,,,3,,,,,,,städt. Hgr.,S
+17,Ludwigsburg Schlossstraße,,,3,,,,,,,Spot (kontinuierlich),S
+18,Mannheim Friedrichsring,,,3,,,,,,,Verkehr,KA
+19,Mannheim-Nord,,,3,,,,,,,städt. Hgr.,KA
+20,Neuenburg,,,3,,,,,,,städt. Hgr.,FR
+21,Pforzheim,,,3,,,,,,,städt. Hgr.,KA
+22,Pforzheim Luisenstraße,,,3,,,,,,,Spot (kontinuierlich),KA
+23,Reutlingen,,,3,,,,,,,städt. Hgr.,TÜ
+24,Reutlingen Lederstraße-Ost,,,4,,,,,,,Verkehr,TÜ
+25,Schramberg Oberndorfer Straße,,,2,,,,,,,Verkehr,FR
+26,Schwarzwald-Süd,,,2,,,,,,,ländl. Hgr.,FR
+27,Schwäbisch Hall,,,3,,,,,,,städt. Hgr.,S
+28,Schwäbische Alb,,,3,,,,,,,ländl. Hgr.,TÜ
+29,Stuttgart Hauptstätter Straße,,,3,,,,,,,Spot (kontinuierlich),S
+30,Stuttgart Hohenheimer Straße,,,2,,,,,,,Spot (kontinuierlich),S
+31,Stuttgart-Bad Cannstatt,,,3,,,,,,,städt. Hgr.,S
+32,Tauberbischofsheim,,,3,,,,,,,städt. Hgr.,S
+33,Tübingen Mühlstraße,,,3,,,,,,,Spot (kontinuierlich),TÜ
+34,Ulm,,,3,,,,,,,städt. Hgr.,TÜ
+35,Villingen-Schwenningen,,,3,,,,,,,städt. Hgr.,FR
+36,Weil am Rhein,,,3,,,,,,,städt. Hgr.,FR
+37,Wiesloch,,,3,,,,,,,städt. Hgr.,KA
